@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Calathea plant",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+    "price": 359,
+    "currency": "Rs.",
+    "image": "./public/images/plantS_1.png"
+  },
+  {
+    "id": 2,
+    "title": "Monstera plant",
+    "description": "Beautiful indoor plant for your home decoration",
+    "price": 429,
+    "currency": "Rs.",
+    "image": "./public/images/plantS_2.png"
+  },
+  {
+    "id": 3,
+    "title": "Cactus plant",
+    "description": "Small decorative cactus for modern interiors",
+    "price": 259,
+    "currency": "Rs.",
+    "image": "./public/images/plantS_3.png"
+  },
+  {
+    "id": 4,
+    "title": "Areca palm",
+    "description": "Fresh green plant to make your room beautiful",
+    "price": 499,
+    "currency": "Rs.",
+    "image": "./public/images/plantS_4.png"
+  },
+  {
+    "id": 5,
+    "title": "Peace Lily",
+    "description": "Elegant indoor plant with beautiful green leaves",
+    "price": 389,
+    "currency": "Rs.",
+    "image": "./public/images/plantS_5.png"
+  },
+  {
+    "id": 6,
+    "title": "Snake plant",
+    "description": "Low maintenance plant for your living space",
+    "price": 329,
+    "currency": "Rs.",
+    "image": "./public/images/plantS_6.png"
+  }
+]
